@@ -1,0 +1,110 @@
+{
+  "name": "@khr3/launchers",
+  "version": "0.3.0",
+  "description": "Zero-dependency KHR launcher planner, 240Hz mechanism & ballistics solver, procedural 3D armory .glb synthesis (@khr3/launchers/three), and R3F <KhrLauncher> HeldItem rig (@khr3/launchers/react).",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./three": {
+      "types": "./dist/three.d.ts",
+      "import": "./dist/three.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "LICENSE",
+    "README.md",
+    "AGENTS.md",
+    "CLAUDE.md"
+  ],
+  "keywords": [
+    "khr3",
+    "launchers",
+    "armory",
+    "khr_physics_rigid_bodies",
+    "sockets",
+    "gltf",
+    "glb",
+    "threejs",
+    "r3f",
+    "ecctrl",
+    "gamedev"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pinkAphant/khr3-launchers.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pinkAphant/khr3-launchers/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.build.json --noEmit && tsc --noEmit",
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && rm -f dist/*.test.*",
+    "example": "tsx example/index.ts",
+    "prepack": "npm run build",
+    "pack:dry": "npm pack --dry-run"
+  },
+  "peerDependencies": {
+    "@khr3/body": ">=0.2.0",
+    "@khr3/core": ">=0.2.20",
+    "@react-three/fiber": ">=9.4.0",
+    "@react-three/rapier": ">=2.2.0",
+    "react": ">=19.0.0",
+    "three": ">=0.184.0"
+  },
+  "peerDependenciesMeta": {
+    "@khr3/body": {
+      "optional": true
+    },
+    "@khr3/core": {
+      "optional": true
+    },
+    "@react-three/fiber": {
+      "optional": true
+    },
+    "@react-three/rapier": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "three": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.2",
+    "@khr3/body": "^0.2.0",
+    "@khr3/core": "^0.2.22",
+    "@pinkaphant/ecctrl": "2.0.4-beta.12",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
+    "@react-three/rapier": "^2.2.0",
+    "@react-three/test-renderer": "^9.1.1",
+    "@types/node": "^22.20.5",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.184.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "three": "^0.184.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.8.3"
+  }
+}

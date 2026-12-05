@@ -1,0 +1,5 @@
+# `@khr3/launchers` (`khr3-launchers`) — Agent & Contributor Guide
+
+- **Zero-Dependency Root (`.`)**: Keep `@khr3/launchers` (`src/index.ts`) zero-dependency pure TypeScript ESM (`three`, `react`, and `koota` free): KHR moving-part planner (`planLauncher`), Jacobi principal inertia, SI `DEFAULT_AMMO_CATALOG`, `stepLauncher` cycle FSM, and the 240Hz `khr-armory` mechanism & ballistics solver.
+- **Procedural 3D Armory (`./three`) & R3F Glue (`./react`)**: `@khr3/launchers/three` (`src/three.ts`) synthesizes all 7 modular 3D launcher rigs (`pistol`, `revolver`, `smg`, `bolt-rifle`, `shotgun`, `rotary-gl`, `rpg`), 8-stage ammo LODs, and validated `@khr3/core` `KhrAssetBundle`s (`loadArmoryLauncherBundle`). `@khr3/launchers/react` (`src/KhrLauncher.tsx`) mounts directly onto `@khr3/body/react` `<HeldItem>` at priority `0` in `useFrame` with zero Rapier impulse joints and zero per-frame allocations.
+- **Verification**: Keep [README.md](./README.md) and [docs/api-reference.md](./docs/api-reference.md) aligned with exports, and verify with `npm run typecheck && npm test && npm run build`.
