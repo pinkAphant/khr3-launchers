@@ -23,6 +23,9 @@ import { getAllArchetypeJoints, WEAPON_ARCHETYPES } from './weaponSpecs.js';
 /** Fixed 240 Hz simulation step (4.1667 ms) for stiff KHR mechanism springs & ballistics */
 export const FIXED_DT = 1 / 240;
 
+/** ULP-scaled bound for floating-point residue left by fixed-tick accumulator subtraction. */
+const ACCUMULATOR_RESIDUE_EPSILON = 64 * Number.EPSILON * FIXED_DT;
+
 /** Minimum supported frame rate step (1/30 s = 8 exact FIXED_DT substeps) */
 export const STEP_30FPS_DT = 1 / 30;
 export const SUBSTEPS_PER_30FPS_FRAME = 8;
@@ -894,6 +897,9 @@ export function advanceFixedSimulation(
   while (state.accumulator >= FIXED_DT && stepsRun < MAX_CATCHUP_STEPS) {
     stepFixedArmorySim(state, tuning, loadout, origin, events);
     state.accumulator -= FIXED_DT;
+    if (Math.abs(state.accumulator) <= ACCUMULATOR_RESIDUE_EPSILON) {
+      state.accumulator = 0;
+    }
     stepsRun++;
   }
 

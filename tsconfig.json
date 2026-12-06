@@ -10,5 +10,5 @@
     "isolatedModules": true,
     "noEmit": true
   },
-  "include": ["src", "tests", "example"]
+  "include": ["src", "test", "tests", "example"]
 }
