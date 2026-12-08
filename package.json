@@ -1,6 +1,6 @@
 {
   "name": "@khr3/launchers",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Zero-dependency KHR launcher planner, 240Hz mechanism & ballistics solver, procedural 3D armory .glb synthesis (@khr3/launchers/three), and R3F <KhrLauncher> HeldItem rig (@khr3/launchers/react).",
   "license": "MIT",
   "type": "module",
@@ -93,7 +93,7 @@
     "@dimforge/rapier3d-compat": "^0.19.2",
     "@khr3/body": "^0.2.0",
     "@khr3/core": "^0.2.22",
-    "@pinkaphant/ecctrl": "2.0.4-beta.14",
+    "@pinkaphant/ecctrl": "2.0.4-beta.15",
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.6.1",
     "@react-three/rapier": "^2.2.0",
