@@ -62,8 +62,8 @@
     "pack:dry": "npm pack --dry-run"
   },
   "peerDependencies": {
-    "@khr3/body": ">=0.2.0",
-    "@khr3/core": ">=0.2.20",
+    "@khr3/body": "0.2.1",
+    "@khr3/core": "0.3.3",
     "@react-three/fiber": ">=9.4.0",
     "@react-three/rapier": ">=2.2.0",
     "react": ">=19.0.0",
@@ -91,9 +91,9 @@
   },
   "devDependencies": {
     "@dimforge/rapier3d-compat": "^0.19.2",
-    "@khr3/body": "^0.2.0",
-    "@khr3/core": "^0.2.22",
-    "@pinkaphant/ecctrl": "2.0.4-beta.15",
+    "@khr3/body": "0.2.1",
+    "@khr3/core": "^0.3.3",
+    "@pinkaphant/ecctrl": "^2.0.4-beta.15",
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.6.1",
     "@react-three/rapier": "^2.2.0",
